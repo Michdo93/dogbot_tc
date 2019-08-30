@@ -3,17 +3,15 @@
   <name>dogbot_gazebo</name>
   <version>0.1.0</version>
   <description>
-        Display and control of React Robotics' DogBot in Gazebo
+        URDF description for ReactAI's DogBot
   </description>
 
   <maintainer email="craftit@gmail.com">Charles Galambos</maintainer>
 
-  <license>BSD</license>
-
-  <url type="website">https://www.reactrobotics.com</url>
-  <url type="repository">https://github.com/ReactRobotics/DogBotV4</url>
-
-  <author email="craftit@gmail.com">Charles Galambos</author>
+  <!-- One license tag required, multiple allowed, one license per tag -->
+  <!-- Commonly used license strings: -->
+  <!--   BSD, MIT, Boost Software License, GPLv2, GPLv3, LGPLv2.1, LGPLv3 -->
+  <license>TODO</license>
   
   <buildtool_depend>catkin</buildtool_depend>
   <run_depend>urdf</run_depend>

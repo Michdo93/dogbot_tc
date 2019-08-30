@@ -1,18 +1,11 @@
 <?xml version="1.0"?>
 
-<!-- gztest.launch -->  
-<!-- 2019 React Robotics Ltd -->  
-<!-- Nic Greenway, nic@reactrobotics.com -->  
-
-<!-- top-level Gazebo launch file for dogbot simulation.
-     usage example, with physics paused:
-     roslaunch dogbot_gazebo gztest.launch paused:=true
--->  
+<!-- top-level Gazebo launch file for dogbot simulation -->  
 
 <launch>
 
   <!-- these are the arguments you can pass this launch file, for example paused:=true -->
-  <arg name="paused" default="false"/>
+  <arg name="paused" default="true"/>
   <arg name="use_sim_time" default="true"/>
   <arg name="gui" default="true"/>
   <arg name="debug" default="false"/>
@@ -34,7 +27,6 @@
     <include file="$(find dogbot_gazebo)/launch/dog.launch">
       <arg name="postgres_log" value="$(arg postgres_log)" />
       <arg name="model" value="$(arg model)" />
-      <arg name="paused" value="$(arg paused)"/>
     </include>
   </group>
  
